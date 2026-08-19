@@ -15,10 +15,11 @@ but somebody needed.
 
 ### What I do
 
-I spend most of my time building **AI infrastructure** — routers, proxies, and
+I spend most of my time building **desktop tools and game tooling** — Tauri
+apps that respect your machine, MCP servers, and SillyTavern extensions. The
+rest of the time I tinker with **AI infrastructure**: routers, proxies, and
 gateways that connect coding tools to any LLM provider, preferably free,
-preferably local. The rest of the time I build desktop apps that respect your
-machine: single binary, no Electron, no telemetry.
+preferably local.
 
 ```text
 go → typescript → rust        the trajectory of someone chasing smaller binaries
@@ -28,12 +29,11 @@ go → typescript → rust        the trajectory of someone chasing smaller bina
 
 | Project | What it is |
 | --- | --- |
-| [**9router**](https://github.com/rendyuwu/9router) | Free AI router — connect Claude Code, Cursor, Copilot & friends to 40+ providers, with auto-fallback and token savings |
-| [**enowx**](https://github.com/rendyuwu/enowx) | Developer workspace in a single binary: AI gateway, plugin runtime, terminal, all local-first |
 | [**tervia**](https://github.com/rendyuwu/tervia) | TEDI — eight dev tools in one window, Tauri 2, no Electron, no telemetry |
 | [**ketikin**](https://github.com/rendyuwu/ketikin) | Cross-platform auto-typer for consoles that refuse your clipboard (VMs, KVM-over-IP, RDP) |
 | [**arknights-mcp**](https://github.com/rendyuwu/arknights-mcp) | Arknights game intelligence over Model Context Protocol, backed by versioned SQLite snapshots |
-| [**ComfyInject**](https://github.com/rendyuwu/ComfyInject) | SillyTavern ⇄ local ComfyUI — inline image generation from chat markers |
+| [**SillyTavern-SideThread**](https://github.com/rendyuwu/SillyTavern-SideThread) | Out-of-character side chat for SillyTavern — discuss lore without touching the main story |
+| [**st-english-coach**](https://github.com/rendyuwu/st-english-coach) | SillyTavern extension that tracks language-learning stats with LLMs |
 
 ### Toolbox
 
@@ -53,7 +53,7 @@ go → typescript → rust        the trajectory of someone chasing smaller bina
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=rendyuwu&show_icons=true&theme=github_dark&hide_border=true&hide_title=true&count_private=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=rendyuwu&show_icons=true&theme=github_dark&hide_border=true&hide_title=true" />
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rendyuwu&layout=compact&theme=github_dark&hide_border=true&hide_title=true&langs_count=6" />
 
 </div>
