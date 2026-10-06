@@ -1,65 +1,68 @@
 <div align="center">
 
-# rendyuwu
+<img src="assets/header.svg" width="100%" alt="rendy@homelab:~$ whoami. Rendy Wijaya: I build local-first desktop apps and the plumbing between you and AI. Stack: Rust, TypeScript, Python, Go. Ships to macOS, Linux and Windows. Telemetry: none." />
 
-**I build the plumbing between you and AI.**
+<br />
 
-AI gateways, local-first tools, and the occasional extension nobody asked for
-but somebody needed.
-
-[![Profile Views](https://komarev.com/ghpvc/?username=rendyuwu&color=2d3748&style=flat-square&label=views)](https://github.com/rendyuwu)
+[![tervia.rendy.dev](https://img.shields.io/badge/tervia.rendy.dev-171a38?style=for-the-badge&logo=tauri&logoColor=5fd0c8)](https://tervia.rendy.dev/)
+[![subclave.rendy.dev](https://img.shields.io/badge/subclave.rendy.dev-18244d?style=for-the-badge&logo=tauri&logoColor=f5b83d)](https://subclave.rendy.dev/)
+[![Profile views](https://komarev.com/ghpvc/?username=rendyuwu&style=for-the-badge&color=2bb5ae&label=VIEWS)](https://github.com/rendyuwu)
 
 </div>
 
----
+## Apps I ship
 
-### What I do
+Desktop apps on Tauri 2: a Rust core and one webview. Signed updates, no
+account, no telemetry. macOS, Linux and Windows.
 
-I spend most of my time building **desktop tools and game tooling** — Tauri
-apps that respect your machine, MCP servers, and SillyTavern extensions. The
-rest of the time I tinker with **AI infrastructure**: routers, proxies, and
-gateways that connect coding tools to any LLM provider, preferably free,
-preferably local.
-
-```text
-go → typescript → rust        the trajectory of someone chasing smaller binaries
-```
-
-### Selected work
-
-| Project | What it is |
-| --- | --- |
-| [**tervia**](https://github.com/rendyuwu/tervia) | TEDI — eight dev tools in one window, Tauri 2, no Electron, no telemetry |
-| [**ketikin**](https://github.com/rendyuwu/ketikin) | Cross-platform auto-typer for consoles that refuse your clipboard (VMs, KVM-over-IP, RDP) |
-| [**arknights-mcp**](https://github.com/rendyuwu/arknights-mcp) | Arknights game intelligence over Model Context Protocol, backed by versioned SQLite snapshots |
-| [**SillyTavern-SideThread**](https://github.com/rendyuwu/SillyTavern-SideThread) | Out-of-character side chat for SillyTavern — discuss lore without touching the main story |
-| [**st-english-coach**](https://github.com/rendyuwu/st-english-coach) | SillyTavern extension that tracks language-learning stats with LLMs |
-
-### Toolbox
+<a href="https://tervia.rendy.dev/"><img src="assets/tervia.svg" width="100%" alt="Tervia: the machines you log into, in one window. SSH, RDP, SFTP and port forwarding, with a shared vault and end-to-end encrypted sync. Rust and one webview, not Electron. No account, no telemetry." /></a>
 
 <div align="center">
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
+[![Website](https://img.shields.io/badge/website-tervia.rendy.dev-2bb5ae?style=flat-square&labelColor=171a38)](https://tervia.rendy.dev/)
+[![Latest release](https://img.shields.io/github/v/release/rendyuwu/tervia?style=flat-square&label=download&color=4f55cf&labelColor=171a38)](https://github.com/rendyuwu/tervia/releases/latest)
+[![Source](https://img.shields.io/badge/source-rendyuwu%2Ftervia-8c92f0?style=flat-square&logo=github&labelColor=171a38)](https://github.com/rendyuwu/tervia)
 
 </div>
 
-### Numbers
+<a href="https://subclave.rendy.dev/"><img src="assets/subclave.svg" width="100%" alt="Subclave: your passwords live on your computer. One encrypted vault file and no account, synced through your own S3 bucket or WebDAV share, with login fill in Chrome and Firefox." /></a>
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=rendyuwu&show_icons=true&theme=github_dark&hide_border=true&hide_title=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rendyuwu&layout=compact&theme=github_dark&hide_border=true&hide_title=true&langs_count=6" />
+[![Website](https://img.shields.io/badge/website-subclave.rendy.dev-f5b83d?style=flat-square&labelColor=18244d)](https://subclave.rendy.dev/)
+[![Latest release](https://img.shields.io/github/v/release/rendyuwu/subclave?style=flat-square&label=download&color=f5b83d&labelColor=18244d)](https://github.com/rendyuwu/subclave/releases/latest)
+[![Source](https://img.shields.io/badge/source-rendyuwu%2Fsubclave-9ea9c8?style=flat-square&logo=github&labelColor=18244d)](https://github.com/rendyuwu/subclave)
 
 </div>
 
-<div align="center">
+## Also on the workbench
 
-<sub>local-first · single binary · no telemetry · it works on my homelab</sub>
+<p align="center">
+  <a href="https://github.com/rendyuwu/ketikin"><img src="assets/card-ketikin.svg" width="49%" alt="Ketikin, a Tauri 2 desktop app in Rust: types text as real keystrokes into consoles that refuse a paste, such as VM consoles, KVM-over-IP, RDP and BIOS screens." /></a>
+  <a href="https://github.com/rendyuwu/noa"><img src="assets/card-noa.svg" width="49%" alt="NOA, an MCP server in Python for LibreChat: 14 RBAC-gated infrastructure tools; changes wait until an operator approves them." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/rendyuwu/arknights-mcp"><img src="assets/card-arknights-mcp.svg" width="49%" alt="arknights-mcp, an MCP server in Python: Arknights stage, enemy and operator data, served from versioned SQLite snapshots." /></a>
+  <a href="https://github.com/rendyuwu/pve-balloon"><img src="assets/card-pve-balloon.svg" width="49%" alt="pve-balloon, a Python CLI for Proxmox VE: which VMs actually balloon across a whole cluster, in 1 + N API calls, standard library only." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/rendyuwu/SillyTavern-SideThread"><img src="assets/card-sillytavern-sidethread.svg" width="49%" alt="Side Thread, a SillyTavern extension in JavaScript: /btw for roleplay, ask about the story without writing anything into the chat." /></a>
+  <a href="https://github.com/rendyuwu/st-english-coach"><img src="assets/card-st-english-coach.svg" width="49%" alt="English Coach, a SillyTavern extension in TypeScript: learn English while roleplaying, with corrections and vocabulary under each character reply." /></a>
+</p>
 
-</div>
+## Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,ts,react,tauri,py,fastapi,go,nextjs,postgres,sqlite,tailwind,vite,docker,linux,cloudflare,bash&perline=8" alt="Rust, TypeScript, React, Tauri, Python, FastAPI, Go, Next.js, PostgreSQL, SQLite, Tailwind CSS, Vite, Docker, Linux, Cloudflare, Bash" />
+  <br />
+  <sub><code>go → typescript → rust</code>: the trajectory of someone chasing smaller binaries</sub>
+</p>
+
+## Numbers
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rendyuwu&show_icons=true&hide=stars,issues&show=prs_merged&card_width=460&bg_color=180,131636,0c0e24&title_color=e8eaf4&text_color=c3c8dc&icon_color=5fd0c8&ring_color=2bb5ae&border_color=2a2e55&border_radius=16" alt="GitHub stats for rendyuwu" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rendyuwu&layout=compact&hide=html,css&langs_count=8&card_width=320&bg_color=180,131636,0c0e24&title_color=e8eaf4&text_color=c3c8dc&border_color=2a2e55&border_radius=16" alt="Most used languages" />
+</p>
+
+<img src="assets/footer.svg" width="100%" alt="rendy@homelab:~$ exit. Local-first, single binary, no telemetry, it works on my homelab." />
